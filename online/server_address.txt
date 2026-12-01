@@ -1,0 +1,5 @@
+# Servidor Publico GT3 Online (SEM VPN / SEM Radmin / SEM cartao!)
+# Hub Online 24h (Fly.io Sao Paulo): gt3-nativo-online-br.fly.dev:80
+# Relay UDP Corrida i.LINK (playit.gg Brasil): wap-donations.tun.ply.gg:42269
+HTTP_SERVER=gt3-nativo-online-br.fly.dev:80
+UDP_RELAY=wap-donations.tun.ply.gg:42269

@@ -1,0 +1,23 @@
+{
+  "projeto": "Gran Turismo 3 - investigacao",
+  "estado": "Sem ISO; nenhum codigo do jogo recompilado",
+  "ps2recomp_commit": "eb8688b2fd191129f103a39543002c005b33409c",
+  "ps2recomp_origem": "https://github.com/ran-j/PS2Recomp",
+  "arquivos": [
+    {
+      "nome": "cmake-4.4.4-windows-x86_64.zip",
+      "bytes": 54400562,
+      "sha256": "BACE36E94B31C68AB6FA295F26DFA11219E0701CF7C94B0284A7D1CB13DAC536"
+    },
+    {
+      "nome": "cmake-sha256.txt",
+      "bytes": 2015,
+      "sha256": "560231A0064D3F39C078D6B242DAB4A93A8ED17A80E997A56851F338A91E9D65"
+    },
+    {
+      "nome": "w64devkit-x64-2.10.1.7z.exe",
+      "bytes": 67263552,
+      "sha256": "ADD1EDF984CE4D473CFEB7C52E0AB38DB73A855BBA6C7F564D5E16648EB2896A"
+    }
+  ]
+}

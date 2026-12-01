@@ -1,0 +1,61 @@
+# Arquivos e pastas do jogo comercial / extraidos do disco (nao versionar)
+jogo/
+mc0/
+mc1/
+remaster/
+online/carros_3d/
+online/data/
+traducao_ptbr/overlay/
+traducao_ptbr/preview_tex/
+
+# Builds, caches de compilacao e temporarios
+build/
+build-*/
+.tmp-compile/
+temporarios/
+downloads/
+logs/
+scratch/
+ghidra-projeto/
+rea-tools/
+analise-irx/
+
+# Ferramentas portateis pesadas (manter apenas os scripts em ferramentas/)
+ferramentas/cmake-*/
+ferramentas/ghidra_*/
+ferramentas/jdk-*/
+ferramentas/playit/
+ferramentas/rizin-*/
+ferramentas/w64devkit/
+
+# Binarios, bibliotecas compiladas e midias grandes
+*.exe
+*.dll
+*.lib
+*.a
+*.o
+*.obj
+*.pdb
+*.gch
+*.iso
+*.bin
+*.img
+*.VOL
+*.PSS
+*.IPU
+*.gt3m
+*.yuv
+*.m2v
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Python / OS / Temporarios
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+1

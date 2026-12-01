@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gran Turismo 3 Online Hub</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Barra global de convites (visivel em qualquer tela: loja, garagem, perfil, etc.) -->
+  <div id="invite-banner" class="invite-banner hidden"></div>
+
+  <!-- OVERLAY DE CONTAGEM REGRESSIVA 3-2-1-LARGADA -->
+  <div id="countdown-overlay" class="countdown-overlay hidden">
+    <div class="countdown-card">
+      <div class="start-lights">
+        <span class="light" id="light-1"></span>
+        <span class="light" id="light-2"></span>
+        <span class="light" id="light-3"></span>
+      </div>
+      <div id="countdown-number" class="countdown-number">3</div>
+      <div id="countdown-track" class="countdown-track">Preparando motores...</div>
+      <div id="countdown-sub" class="countdown-sub">O GT3 sera aberto automaticamente na largada</div>
+    </div>
+  </div>
+
+  <!-- TELA DE AUTENTICACAO -->
+  <main id="auth-view" class="auth-shell">
+    <section class="auth-card">
+      <div class="brand-header">
+        <div class="brand-stripe"></div>
+        <h1>GRAN TURISMO 3 <span>ONLINE HUB</span></h1>
+        <p>Multiplayer persistente integrado ao i.LINK UDP nativo</p>
+      </div>
+
+      <button type="button" id="btn-guest-login" class="btn btn-success" style="width:100%;margin-bottom:16px;">
+        ⚡ Testar Agora como Visitante (Sem Criar Conta)
+      </button>
+
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-auth-tab="login">Entrar</button>
+        <button class="auth-tab" data-auth-tab="register">Criar Conta</button>
+        <button class="auth-tab" data-auth-tab="recover">Recuperar Senha</button>
+      </div>
+
+      <form id="form-login" class="auth-form">
+        <label>Usuario <input type="text" name="username" required autocomplete="username" placeholder="ex: ayrton_gt3" /></label>
+        <label>Senha <input type="password" name="password" required autocomplete="current-password" placeholder="Sua senha" /></label>
+        <button type="submit" class="btn btn-primary">Entrar na Conta</button>
+      </form>
+
+      <form id="form-register" class="auth-form hidden">
+        <label>Nome de usuario (login) <input type="text" name="username" required placeholder="3 a 24 caracteres" /></label>
+        <label>Nome de piloto <input type="text" name="driver_name" required placeholder="Como aparece nas corridas" /></label>
+        <label>Senha <input type="password" name="password" required minlength="6" placeholder="Minimo 6 caracteres" /></label>
+        <label>Avatar
+          <select name="avatar" id="register-avatar-select"></select>
+        </label>
+        <button type="submit" class="btn btn-primary">Criar Conta e Comecar</button>
+      </form>
+
+      <form id="form-recover" class="auth-form hidden">
+        <label>Usuario <input type="text" name="username" required placeholder="Seu nome de usuario" /></label>
+        <label>Codigo de recuperacao <input type="text" name="recovery_code" required placeholder="GT3-XXXX-XXXX-XXXX" /></label>
+        <label>Nova senha <input type="password" name="new_password" required minlength="6" placeholder="Minimo 6 caracteres" /></label>
+        <button type="submit" class="btn btn-primary">Redefinir Senha</button>
+      </form>
+
+      <div id="recovery-code-box" class="recovery-box hidden"></div>
+      <div id="auth-error" class="error-msg hidden"></div>
+    </section>
+  </main>
+
+  <!-- APLICACAO PRINCIPAL -->
+  <div id="app-view" class="app-shell hidden">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="gt-badge">GT3</span>
+        <div>
+          <strong>ONLINE HUB</strong>
+          <small>i.LINK Battle Multiplayer</small>
+        </div>
+      </div>
+
+      <div class="topbar-stats">
+        <button class="btn btn-primary btn-sm" id="btn-quick-match" title="Entra automaticamente em uma sala publica ou cria uma nova">⚡ Partida Rapida</button>
+        <button class="btn btn-ghost btn-sm" id="btn-toggle-sound" title="Ativar ou silenciar efeitos sonoros">🔊 Som</button>
+        <button class="btn btn-ghost btn-sm" id="btn-toggle-autolaunch" title="Abrir GT3 automaticamente ao terminar o 3-2-1">🚀 Auto-GT3: ON</button>
+        <div class="pill pill-credits" id="top-credits">Cr. 0</div>
+        <div class="pill pill-level" id="top-level">Nv. 1</div>
+        <div class="pill pill-car" id="top-car">Carro</div>
+        <div class="user-chip" id="top-user">
+          <span class="avatar-dot" id="top-avatar">🏁</span>
+          <span id="top-driver">Piloto</span>
+        </div>
+        <button class="btn btn-ghost btn-sm" id="btn-logout">Sair</button>
+      </div>
+    </header>
+    <div id="activity-bar" class="activity-bar hidden"></div>
+
+    <div class="layout">
+      <nav class="sidebar">
+        <button class="nav-btn active" data-tab="players">Jogadores Online</button>
+        <button class="nav-btn" data-tab="friends">Amigos <span id="badge-friends" class="badge hidden">0</span></button>
+        <button class="nav-btn" data-tab="rooms">Salas &amp; Corridas <span id="badge-invites" class="badge hidden">0</span></button>
+        <button class="nav-btn" data-tab="shop">Loja de Carros</button>
+        <button class="nav-btn" data-tab="garage">Minha Garagem</button>
+        <button class="nav-btn" data-tab="rankings">Rankings</button>
+        <button class="nav-btn" data-tab="profile">Meu Perfil</button>
+      </nav>
+
+      <main class="content">
+        <!-- TAB: JOGADORES ONLINE -->
+        <section id="tab-players" class="tab-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Jogadores Online</h2>
+              <p>Atualizacao automatica em tempo real. Veja perfis, adicione amigos ou convide para correr.</p>
+            </div>
+            <label class="toggle-inline">
+              <input type="checkbox" id="chk-only-online" /> Apenas online
+            </label>
+          </div>
+          <div id="players-grid" class="card-grid"></div>
+        </section>
+
+        <!-- TAB: AMIGOS -->
+        <section id="tab-friends" class="tab-panel hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Sistema de Amigos</h2>
+              <p>Gerencie solicitacoes, veja quem esta online e convide diretamente para sua sala.</p>
+            </div>
+          </div>
+          <div id="friends-incoming-wrap" class="section-block hidden">
+            <h3>Solicitacoes Recebidas</h3>
+            <div id="friends-incoming" class="card-grid"></div>
+          </div>
+          <div class="section-block">
+            <h3>Meus Amigos</h3>
+            <div id="friends-list" class="card-grid"></div>
+          </div>
+          <div id="friends-outgoing-wrap" class="section-block hidden">
+            <h3>Solicitacoes Enviadas</h3>
+            <div id="friends-outgoing" class="card-grid"></div>
+          </div>
+        </section>
+
+        <!-- TAB: SALAS & CORRIDAS -->
+        <section id="tab-rooms" class="tab-panel hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Salas &amp; Corridas Online</h2>
+              <p>Crie salas privadas ou publicas, convide jogadores e inicie diretamente o GT3 conectado via i.LINK UDP.</p>
+            </div>
+          </div>
+
+          <div class="rooms-top-grid">
+            <form id="form-create-room" class="card form-card">
+              <h3>Criar Nova Sala</h3>
+              <label>Nome da Sala <input type="text" name="name" value="Corrida GT3 Online" required /></label>
+              <label>Pista <select name="track_name" id="room-track-select"></select></label>
+              <div class="row-2">
+                <label>Voltas <input type="number" name="laps" min="1" max="99" value="3" /></label>
+                <label>Max. Jogadores <input type="number" name="max_players" min="2" max="6" value="6" /></label>
+              </div>
+              <label>Seu IP LAN/VPN (opcional) <input type="text" name="udp_host" placeholder="127.0.0.1 ou IP Radmin/ZeroTier" /></label>
+              <label class="toggle-inline"><input type="checkbox" name="is_private" /> Sala privada (apenas convite ou codigo)</label>
+              <button type="submit" class="btn btn-primary">Criar Sala</button>
+            </form>
+
+            <form id="form-join-code" class="card form-card">
+              <h3>Entrar por Codigo</h3>
+              <label>Codigo da Sala <input type="text" name="code" placeholder="Ex: A1B2C3" required /></label>
+              <label>Seu IP LAN/VPN (opcional) <input type="text" name="udp_host" placeholder="127.0.0.1 ou IP Radmin/ZeroTier" /></label>
+              <button type="submit" class="btn btn-secondary">Entrar na Sala</button>
+              <div class="rewards-legend">
+                <h4>Recompensas por Posicao</h4>
+                <ul>
+                  <li>1º lugar: <strong>10.000 Cr.</strong></li>
+                  <li>2º lugar: <strong>7.000 Cr.</strong></li>
+                  <li>3º lugar: <strong>5.000 Cr.</strong></li>
+                  <li>4º lugar: <strong>3.000 Cr.</strong></li>
+                  <li>Demais: <strong>1.000 Cr.</strong></li>
+                </ul>
+              </div>
+            </form>
+          </div>
+
+          <div id="active-room-panel" class="section-block hidden"></div>
+
+          <div class="section-block">
+            <h3>Salas Disponiveis</h3>
+            <div id="rooms-list" class="card-grid"></div>
+          </div>
+        </section>
+
+        <!-- TAB: LOJA -->
+        <section id="tab-shop" class="tab-panel hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Concessionaria GT3</h2>
+              <p>Use os creditos ganhos nas corridas para comprar carros e expandir sua garagem.</p>
+            </div>
+            <select id="shop-category-filter" class="select-inline">
+              <option value="ALL">Todas as categorias</option>
+            </select>
+          </div>
+          <div id="shop-grid" class="card-grid"></div>
+        </section>
+
+        <!-- TAB: GARAGEM -->
+        <section id="tab-garage" class="tab-panel hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Minha Garagem</h2>
+              <p>Escolha o carro ativo que aparece no seu perfil, salas e lista de jogadores online.</p>
+            </div>
+          </div>
+          <div id="garage-grid" class="card-grid"></div>
+        </section>
+
+        <!-- TAB: RANKINGS -->
+        <section id="tab-rankings" class="tab-panel hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Rankings Globais</h2>
+              <p>Classificacao persistente de todos os pilotos cadastrados.</p>
+            </div>
+            <select id="ranking-sort" class="select-inline">
+              <option value="wins">Ordenar por Vitorias</option>
+              <option value="level">Ordenar por Nivel / XP</option>
+              <option value="credits">Ordenar por Creditos</option>
+              <option value="races">Ordenar por Corridas</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Piloto</th>
+                  <th>Status</th>
+                  <th>Nivel</th>
+                  <th>Vitorias</th>
+                  <th>Corridas</th>
+                  <th>Aproveit.</th>
+                  <th>Creditos</th>
+                  <th>Carro Atual</th>
+                </tr>
+              </thead>
+              <tbody id="rankings-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- TAB: MEU PERFIL -->
+        <section id="tab-profile" class="tab-panel hidden">
+          <div class="panel-header">
+            <div>
+              <h2>Meu Perfil</h2>
+              <p>Personalize seu piloto e acompanhe seu progresso e historico de corridas.</p>
+            </div>
+          </div>
+          <div id="profile-container"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL DE PERFIL DE OUTRO JOGADOR -->
+  <div id="player-modal" class="modal hidden">
+    <div class="modal-backdrop" id="player-modal-close"></div>
+    <div class="modal-card">
+      <button class="modal-x" id="player-modal-x">✕</button>
+      <div id="player-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

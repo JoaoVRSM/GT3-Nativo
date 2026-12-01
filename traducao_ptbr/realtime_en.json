@@ -1,0 +1,1166 @@
+[
+  {
+    "id": 0,
+    "key": "DATABASEPARTS_PTEXT_ASCC",
+    "max_bytes": 45,
+    "en": "Active Stability Management System"
+  },
+  {
+    "id": 1,
+    "key": "DATABASEPARTS_PTEXT_BRAKE",
+    "max_bytes": 9,
+    "en": "Brakes"
+  },
+  {
+    "id": 2,
+    "key": "DATABASEPARTS_PTEXT_BRAKE_CONTROLLER",
+    "max_bytes": 35,
+    "en": "Brake Balance Controller"
+  },
+  {
+    "id": 3,
+    "key": "DATABASEPARTS_PTEXT_BRAKE_SP",
+    "max_bytes": 27,
+    "en": "Sports Brakes"
+  },
+  {
+    "id": 4,
+    "key": "DATABASEPARTS_PTEXT_CLUTCH",
+    "max_bytes": 10,
+    "en": "Clutch"
+  },
+  {
+    "id": 5,
+    "key": "DATABASEPARTS_PTEXT_CLUTCH_1",
+    "max_bytes": 26,
+    "en": "Clutch/Single"
+  },
+  {
+    "id": 6,
+    "key": "DATABASEPARTS_PTEXT_CLUTCH_2",
+    "max_bytes": 25,
+    "en": "Clutch/Twin"
+  },
+  {
+    "id": 7,
+    "key": "DATABASEPARTS_PTEXT_CLUTCH_3",
+    "max_bytes": 27,
+    "en": "Clutch/Triple"
+  },
+  {
+    "id": 8,
+    "key": "DATABASEPARTS_PTEXT_COMPUTER",
+    "max_bytes": 21,
+    "en": "Racing Chip"
+  },
+  {
+    "id": 9,
+    "key": "DATABASEPARTS_PTEXT_COMPUTER_NORMAL",
+    "max_bytes": 9,
+    "en": "Normal"
+  },
+  {
+    "id": 10,
+    "key": "DATABASEPARTS_PTEXT_COMPUTER_SPORTS",
+    "max_bytes": 11,
+    "en": "Sports"
+  },
+  {
+    "id": 11,
+    "key": "DATABASEPARTS_PTEXT_CONTROL",
+    "max_bytes": 13,
+    "en": "Simulation"
+  },
+  {
+    "id": 12,
+    "key": "DATABASEPARTS_PTEXT_DISPLACEMENT",
+    "max_bytes": 30,
+    "en": "Disp. Increase"
+  },
+  {
+    "id": 13,
+    "key": "DATABASEPARTS_PTEXT_ENGINE_BALANCE",
+    "max_bytes": 27,
+    "en": "Full-Engine Balancing"
+  },
+  {
+    "id": 14,
+    "key": "DATABASEPARTS_PTEXT_EQUIP",
+    "max_bytes": 12,
+    "en": "Equipped"
+  },
+  {
+    "id": 15,
+    "key": "DATABASEPARTS_PTEXT_FLYWHEEL",
+    "max_bytes": 15,
+    "en": "Flywheel"
+  },
+  {
+    "id": 16,
+    "key": "DATABASEPARTS_PTEXT_FLYWHEEL_1",
+    "max_bytes": 25,
+    "en": "Flywheel/Sports"
+  },
+  {
+    "id": 17,
+    "key": "DATABASEPARTS_PTEXT_FLYWHEEL_2",
+    "max_bytes": 31,
+    "en": "Flywheel/Semi-Racing"
+  },
+  {
+    "id": 18,
+    "key": "DATABASEPARTS_PTEXT_FLYWHEEL_3",
+    "max_bytes": 27,
+    "en": "Flywheel/Racing"
+  },
+  {
+    "id": 19,
+    "key": "DATABASEPARTS_PTEXT_GEAR",
+    "max_bytes": 19,
+    "en": "Transmission"
+  },
+  {
+    "id": 20,
+    "key": "DATABASEPARTS_PTEXT_GEAR_1",
+    "max_bytes": 27,
+    "en": "Transmission/Sports"
+  },
+  {
+    "id": 21,
+    "key": "DATABASEPARTS_PTEXT_GEAR_2",
+    "max_bytes": 35,
+    "en": "Transmission/Semi-Racing"
+  },
+  {
+    "id": 22,
+    "key": "DATABASEPARTS_PTEXT_GEAR_3",
+    "max_bytes": 37,
+    "en": "Transmission/Full-Racing"
+  },
+  {
+    "id": 23,
+    "key": "DATABASEPARTS_PTEXT_INTERCOOLER",
+    "max_bytes": 27,
+    "en": "Intercooler"
+  },
+  {
+    "id": 24,
+    "key": "DATABASEPARTS_PTEXT_INTERCOOLER_1",
+    "max_bytes": 34,
+    "en": "Intercooler/Sports"
+  },
+  {
+    "id": 25,
+    "key": "DATABASEPARTS_PTEXT_INTERCOOLER_2",
+    "max_bytes": 35,
+    "en": "Intercooler/Racing"
+  },
+  {
+    "id": 26,
+    "key": "DATABASEPARTS_PTEXT_LIGHT_WEIGHT",
+    "max_bytes": 22,
+    "en": "Lightweight"
+  },
+  {
+    "id": 27,
+    "key": "DATABASEPARTS_PTEXT_LIGHT_WEIGHT_1",
+    "max_bytes": 29,
+    "en": "Lightweight/Stage1"
+  },
+  {
+    "id": 28,
+    "key": "DATABASEPARTS_PTEXT_LIGHT_WEIGHT_2",
+    "max_bytes": 29,
+    "en": "Lightweight/Stage2"
+  },
+  {
+    "id": 29,
+    "key": "DATABASEPARTS_PTEXT_LIGHT_WEIGHT_3",
+    "max_bytes": 29,
+    "en": "Lightweight/Stage3"
+  },
+  {
+    "id": 30,
+    "key": "DATABASEPARTS_PTEXT_LSD",
+    "max_bytes": 37,
+    "en": "Limited-Slip"
+  },
+  {
+    "id": 31,
+    "key": "DATABASEPARTS_PTEXT_LSD_1",
+    "max_bytes": 27,
+    "en": "Limited-Slip/1Way"
+  },
+  {
+    "id": 32,
+    "key": "DATABASEPARTS_PTEXT_LSD_2",
+    "max_bytes": 28,
+    "en": "Limited-Slip/2Way"
+  },
+  {
+    "id": 33,
+    "key": "DATABASEPARTS_PTEXT_LSD_3",
+    "max_bytes": 29,
+    "en": "Limited-Slip/1.5Way"
+  },
+  {
+    "id": 34,
+    "key": "DATABASEPARTS_PTEXT_LSD_4",
+    "max_bytes": 47,
+    "en": "Limited-Slip/Full Customize"
+  },
+  {
+    "id": 35,
+    "key": "DATABASEPARTS_PTEXT_LSD_5",
+    "max_bytes": 33,
+    "en": "AYC Controller"
+  },
+  {
+    "id": 36,
+    "key": "DATABASEPARTS_PTEXT_MODIFY",
+    "max_bytes": 12,
+    "en": "Performed"
+  },
+  {
+    "id": 37,
+    "key": "DATABASEPARTS_PTEXT_MUFFLER",
+    "max_bytes": 15,
+    "en": "Muffler"
+  },
+  {
+    "id": 38,
+    "key": "DATABASEPARTS_PTEXT_MUFFLER_1",
+    "max_bytes": 23,
+    "en": "Muffler/Sports"
+  },
+  {
+    "id": 39,
+    "key": "DATABASEPARTS_PTEXT_MUFFLER_2",
+    "max_bytes": 29,
+    "en": "Muffler/Semi-Racing"
+  },
+  {
+    "id": 40,
+    "key": "DATABASEPARTS_PTEXT_MUFFLER_3",
+    "max_bytes": 25,
+    "en": "Muffler/Racing"
+  },
+  {
+    "id": 41,
+    "key": "DATABASEPARTS_PTEXT_NA_TUNE",
+    "max_bytes": 32,
+    "en": "NA Tune-Up"
+  },
+  {
+    "id": 42,
+    "key": "DATABASEPARTS_PTEXT_NA_TUNE_1",
+    "max_bytes": 41,
+    "en": "NA Tune-Up/Stage1"
+  },
+  {
+    "id": 43,
+    "key": "DATABASEPARTS_PTEXT_NA_TUNE_2",
+    "max_bytes": 41,
+    "en": "NA Tune-Up/Stage2"
+  },
+  {
+    "id": 44,
+    "key": "DATABASEPARTS_PTEXT_NA_TUNE_3",
+    "max_bytes": 41,
+    "en": "NA Tune-Up/Stage3"
+  },
+  {
+    "id": 45,
+    "key": "DATABASEPARTS_PTEXT_NORMAL",
+    "max_bytes": 9,
+    "en": "Normal"
+  },
+  {
+    "id": 46,
+    "key": "DATABASEPARTS_PTEXT_NOTHING",
+    "max_bytes": 7,
+    "en": "N/A"
+  },
+  {
+    "id": 47,
+    "key": "DATABASEPARTS_PTEXT_NO_EQUIP",
+    "max_bytes": 2,
+    "en": "-"
+  },
+  {
+    "id": 48,
+    "key": "DATABASEPARTS_PTEXT_NO_MODIFY",
+    "max_bytes": 2,
+    "en": "-"
+  },
+  {
+    "id": 49,
+    "key": "DATABASEPARTS_PTEXT_PORTPOLISH",
+    "max_bytes": 33,
+    "en": "Port Polish"
+  },
+  {
+    "id": 50,
+    "key": "DATABASEPARTS_PTEXT_PROPELLERSHAFT",
+    "max_bytes": 23,
+    "en": "Driveshaft"
+  },
+  {
+    "id": 51,
+    "key": "DATABASEPARTS_PTEXT_PROPELLERSHAFT_1",
+    "max_bytes": 35,
+    "en": "Driveshaft/Carbon"
+  },
+  {
+    "id": 52,
+    "key": "DATABASEPARTS_PTEXT_RACING_MODIFY",
+    "max_bytes": 33,
+    "en": "Racing Modification"
+  },
+  {
+    "id": 53,
+    "key": "DATABASEPARTS_PTEXT_STAGE_1",
+    "max_bytes": 11,
+    "en": "Stage1"
+  },
+  {
+    "id": 54,
+    "key": "DATABASEPARTS_PTEXT_STAGE_2",
+    "max_bytes": 11,
+    "en": "Stage2"
+  },
+  {
+    "id": 55,
+    "key": "DATABASEPARTS_PTEXT_STAGE_3",
+    "max_bytes": 11,
+    "en": "Stage3"
+  },
+  {
+    "id": 56,
+    "key": "DATABASEPARTS_PTEXT_STAGE_4",
+    "max_bytes": 11,
+    "en": "Stage4"
+  },
+  {
+    "id": 57,
+    "key": "DATABASEPARTS_PTEXT_SUSPENSION",
+    "max_bytes": 15,
+    "en": "Suspension"
+  },
+  {
+    "id": 58,
+    "key": "DATABASEPARTS_PTEXT_SUSPENSION_1",
+    "max_bytes": 29,
+    "en": "Sports Suspension"
+  },
+  {
+    "id": 59,
+    "key": "DATABASEPARTS_PTEXT_SUSPENSION_2",
+    "max_bytes": 35,
+    "en": "Semi-Racing Suspension"
+  },
+  {
+    "id": 60,
+    "key": "DATABASEPARTS_PTEXT_SUSPENSION_3",
+    "max_bytes": 40,
+    "en": "Fully Customizable Suspension"
+  },
+  {
+    "id": 61,
+    "key": "DATABASEPARTS_PTEXT_TCSC",
+    "max_bytes": 34,
+    "en": "TCS Controller"
+  },
+  {
+    "id": 62,
+    "key": "DATABASEPARTS_PTEXT_TIRE",
+    "max_bytes": 12,
+    "en": "Tyres"
+  },
+  {
+    "id": 63,
+    "key": "DATABASEPARTS_PTEXT_TIRE_1",
+    "max_bytes": 20,
+    "en": "Sports Tyres"
+  },
+  {
+    "id": 64,
+    "key": "DATABASEPARTS_PTEXT_TIRE_2",
+    "max_bytes": 35,
+    "en": "Racung Slick Tyres"
+  },
+  {
+    "id": 65,
+    "key": "DATABASEPARTS_PTEXT_TIRE_3",
+    "max_bytes": 36,
+    "en": "Racing Medium Tyres"
+  },
+  {
+    "id": 66,
+    "key": "DATABASEPARTS_PTEXT_TIRE_4",
+    "max_bytes": 37,
+    "en": "Racing Soft Tiyes"
+  },
+  {
+    "id": 67,
+    "key": "DATABASEPARTS_PTEXT_TIRE_5",
+    "max_bytes": 44,
+    "en": "Racing Supersoft Tyres"
+  },
+  {
+    "id": 68,
+    "key": "DATABASEPARTS_PTEXT_TIRE_6",
+    "max_bytes": 24,
+    "en": "Simulation Tyres"
+  },
+  {
+    "id": 69,
+    "key": "DATABASEPARTS_PTEXT_TIRE_7",
+    "max_bytes": 37,
+    "en": "Dirt Racing Tyres"
+  },
+  {
+    "id": 70,
+    "key": "DATABASEPARTS_PTEXT_TIRE_8",
+    "max_bytes": 22,
+    "en": "Rain Tyres"
+  },
+  {
+    "id": 71,
+    "key": "DATABASEPARTS_PTEXT_TIRE_CONTROL",
+    "max_bytes": 24,
+    "en": "Simulation Tyres"
+  },
+  {
+    "id": 72,
+    "key": "DATABASEPARTS_PTEXT_TIRE_DIRT",
+    "max_bytes": 37,
+    "en": "Dirt Racing Tyres"
+  },
+  {
+    "id": 73,
+    "key": "DATABASEPARTS_PTEXT_TIRE_HARD",
+    "max_bytes": 35,
+    "en": "Racing Slick Tyres"
+  },
+  {
+    "id": 74,
+    "key": "DATABASEPARTS_PTEXT_TIRE_MEDIUM",
+    "max_bytes": 36,
+    "en": "Racing Medium Tyres"
+  },
+  {
+    "id": 75,
+    "key": "DATABASEPARTS_PTEXT_TIRE_MEDIUM_HARD",
+    "max_bytes": 42,
+    "en": "Racing Medium-Slick Tyres"
+  },
+  {
+    "id": 76,
+    "key": "DATABASEPARTS_PTEXT_TIRE_MEDIUM_SOFT",
+    "max_bytes": 43,
+    "en": "Racing Medium-Soft Tyres"
+  },
+  {
+    "id": 77,
+    "key": "DATABASEPARTS_PTEXT_TIRE_NORMAL",
+    "max_bytes": 24,
+    "en": "Normal Tyres"
+  },
+  {
+    "id": 78,
+    "key": "DATABASEPARTS_PTEXT_TIRE_SOFT",
+    "max_bytes": 36,
+    "en": "Racing Soft Tyres"
+  },
+  {
+    "id": 79,
+    "key": "DATABASEPARTS_PTEXT_TIRE_SPORTS",
+    "max_bytes": 20,
+    "en": "Sports Tyres"
+  },
+  {
+    "id": 80,
+    "key": "DATABASEPARTS_PTEXT_TIRE_SUPER_HARD",
+    "max_bytes": 42,
+    "en": "Racing Super-Slick Tyres"
+  },
+  {
+    "id": 81,
+    "key": "DATABASEPARTS_PTEXT_TIRE_SUPER_SOFT",
+    "max_bytes": 43,
+    "en": "Racing Super-Soft Tyres"
+  },
+  {
+    "id": 82,
+    "key": "DATABASEPARTS_PTEXT_TURBINE_KIT",
+    "max_bytes": 15,
+    "en": "Turbo Kit"
+  },
+  {
+    "id": 83,
+    "key": "DATABASEPARTS_PTEXT_TURBINE_KIT_1",
+    "max_bytes": 27,
+    "en": "Turbo Kit/Stage1"
+  },
+  {
+    "id": 84,
+    "key": "DATABASEPARTS_PTEXT_TURBINE_KIT_2",
+    "max_bytes": 27,
+    "en": "Turbo Kit/Stage2"
+  },
+  {
+    "id": 85,
+    "key": "DATABASEPARTS_PTEXT_TURBINE_KIT_3",
+    "max_bytes": 27,
+    "en": "Turbo Kit/Stage3"
+  },
+  {
+    "id": 86,
+    "key": "DATABASEPARTS_PTEXT_TURBINE_KIT_4",
+    "max_bytes": 27,
+    "en": "Turbo Kit/Stage4"
+  },
+  {
+    "id": 87,
+    "key": "DATABASEPARTS_PTEXT_V_CT_DEF",
+    "max_bytes": 33,
+    "en": "Variable Center Differential"
+  },
+  {
+    "id": 88,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_2P_BATTLE",
+    "max_bytes": 19,
+    "en": "2P Battle"
+  },
+  {
+    "id": 89,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_ARCADE",
+    "max_bytes": 15,
+    "en": "Arcade Race"
+  },
+  {
+    "id": 90,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_FREE_TIME_TRIAL",
+    "max_bytes": 15,
+    "en": "Free Run"
+  },
+  {
+    "id": 91,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_CHAMPIONSHIP",
+    "max_bytes": 14,
+    "en": "Championship"
+  },
+  {
+    "id": 92,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_LICENSE_A",
+    "max_bytes": 11,
+    "en": "License A-"
+  },
+  {
+    "id": 93,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_LICENSE_B",
+    "max_bytes": 11,
+    "en": "License B-"
+  },
+  {
+    "id": 94,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_LICENSE_IA",
+    "max_bytes": 12,
+    "en": "License IA-"
+  },
+  {
+    "id": 95,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_LICENSE_IB",
+    "max_bytes": 12,
+    "en": "License IB-"
+  },
+  {
+    "id": 96,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_LICENSE_RALLY",
+    "max_bytes": 14,
+    "en": "License R-"
+  },
+  {
+    "id": 97,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_LICENSE_SUPER",
+    "max_bytes": 17,
+    "en": "License S-"
+  },
+  {
+    "id": 98,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_MACHINE_TEST_1000",
+    "max_bytes": 17,
+    "en": "Test 0-1,000m"
+  },
+  {
+    "id": 99,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_MACHINE_TEST_400",
+    "max_bytes": 16,
+    "en": "Test 0-400m"
+  },
+  {
+    "id": 100,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_GT_MACHINE_TEST_MAX",
+    "max_bytes": 28,
+    "en": "Test Max Speed"
+  },
+  {
+    "id": 101,
+    "key": "DATABASERACECATEGORY_TEXT_CATEGORY_LIMITED_TIME_TRIAL",
+    "max_bytes": 17,
+    "en": "Time Trial"
+  },
+  {
+    "id": 102,
+    "key": "GTMODE_ALREADY_YOU_BOUGHT",
+    "max_bytes": 12,
+    "en": "Purchased"
+  },
+  {
+    "id": 103,
+    "key": "MEMORYCARDTEXT_Broken",
+    "max_bytes": 19,
+    "en": "File Damaged"
+  },
+  {
+    "id": 104,
+    "key": "MEMORYCARDTEXT_CPNo",
+    "max_bytes": 5,
+    "en": "No"
+  },
+  {
+    "id": 105,
+    "key": "MEMORYCARDTEXT_CPYes",
+    "max_bytes": 4,
+    "en": "Yes"
+  },
+  {
+    "id": 106,
+    "key": "MEMORYCARDTEXT_CorruptFile",
+    "max_bytes": 22,
+    "en": "Data Damaged"
+  },
+  {
+    "id": 107,
+    "key": "MEMORYCARDTEXT_GT3BestLapReplayData",
+    "max_bytes": 33,
+    "en": "£Ç£Ô£³¡¡£Â£å£ó£ô¡¡£Ì£á£ð"
+  },
+  {
+    "id": 108,
+    "key": "MEMORYCARDTEXT_GT3GameData",
+    "max_bytes": 39,
+    "en": "£Ç£Ô£³¡¡£Ç£á£í£å¡¡£Ä£á£ô£á"
+  },
+  {
+    "id": 109,
+    "key": "MEMORYCARDTEXT_GT3LicenseReplayData",
+    "max_bytes": 33,
+    "en": "£Ç£Ô£³¡¡£Ì£é£ã¡¥¡¡£Ò£å£ð£ì£á£ù"
+  },
+  {
+    "id": 110,
+    "key": "MEMORYCARDTEXT_GT3ReplayData",
+    "max_bytes": 33,
+    "en": "£Ç£Ô£³¡¡£Ò£å£ð£ì£á£ù"
+  },
+  {
+    "id": 111,
+    "key": "MEMORYCARDTEXT_GT3SettingData",
+    "max_bytes": 33,
+    "en": "£Ç£Ô£³¡¡£Ó£å£ô£ô£é£î£ç¡¡£Ä£á£ô£á"
+  },
+  {
+    "id": 112,
+    "key": "MEMORYCARDTEXT_KbFree",
+    "max_bytes": 14,
+    "en": "KB Free"
+  },
+  {
+    "id": 113,
+    "key": "MEMORYCARDTEXT_Lap",
+    "max_bytes": 7,
+    "en": "lap"
+  },
+  {
+    "id": 114,
+    "key": "MEMORYCARDTEXT_Laps",
+    "max_bytes": 8,
+    "en": "laps"
+  },
+  {
+    "id": 115,
+    "key": "MEMORYCARDTEXT_NO_MEMORYCARD",
+    "max_bytes": 27,
+    "en": "No Memory Card (PS2)"
+  },
+  {
+    "id": 116,
+    "key": "MEMORYCARDTEXT_Reading",
+    "max_bytes": 20,
+    "en": "reading..."
+  },
+  {
+    "id": 117,
+    "key": "MEMORYCARDTEXT_Unformatted",
+    "max_bytes": 17,
+    "en": "unformatted"
+  },
+  {
+    "id": 118,
+    "key": "PRIZE_RT_MSG_BONUS_PREFIX",
+    "max_bytes": 7,
+    "en": "Prize"
+  },
+  {
+    "id": 119,
+    "key": "RACEDISPLAY_AutoDrive",
+    "max_bytes": 19,
+    "en": "AUTO DRIVE"
+  },
+  {
+    "id": 120,
+    "key": "RACEDISPLAY_BestTimeLabel",
+    "max_bytes": 9,
+    "en": "Best"
+  },
+  {
+    "id": 121,
+    "key": "RACEDISPLAY_DemoMode",
+    "max_bytes": 15,
+    "en": "Demonstration"
+  },
+  {
+    "id": 122,
+    "key": "RACEDISPLAY_EnduranceFinal",
+    "max_bytes": 21,
+    "en": "FINAL LAP!"
+  },
+  {
+    "id": 123,
+    "key": "RACEDISPLAY_EnduranceLaps",
+    "max_bytes": 19,
+    "en": "%d MORE LAPS"
+  },
+  {
+    "id": 124,
+    "key": "RACEDISPLAY_ExamFail",
+    "max_bytes": 14,
+    "en": "FAIL"
+  },
+  {
+    "id": 125,
+    "key": "RACEDISPLAY_ExamPass",
+    "max_bytes": 19,
+    "en": "PASS"
+  },
+  {
+    "id": 126,
+    "key": "RACEDISPLAY_ExamTimeOver",
+    "max_bytes": 16,
+    "en": "TIME EXPIRED"
+  },
+  {
+    "id": 127,
+    "key": "RACEDISPLAY_FastestTimeLabel",
+    "max_bytes": 13,
+    "en": "Fastest"
+  },
+  {
+    "id": 128,
+    "key": "RACEDISPLAY_FreeRunHelp",
+    "max_bytes": 56,
+    "en": "Press START to End Session"
+  },
+  {
+    "id": 129,
+    "key": "RACEDISPLAY_FreeRunReady",
+    "max_bytes": 49,
+    "en": "Timer Starts at Finish Line"
+  },
+  {
+    "id": 130,
+    "key": "RACEDISPLAY_GameOver",
+    "max_bytes": 14,
+    "en": "GAME OVER"
+  },
+  {
+    "id": 131,
+    "key": "RACEDISPLAY_LapCountLabel",
+    "max_bytes": 7,
+    "en": "Lap"
+  },
+  {
+    "id": 132,
+    "key": "RACEDISPLAY_LapDiffInfo",
+    "max_bytes": 8,
+    "en": "Laps"
+  },
+  {
+    "id": 133,
+    "key": "RACEDISPLAY_LapTimeLabel",
+    "max_bytes": 7,
+    "en": "Lap"
+  },
+  {
+    "id": 134,
+    "key": "RACEDISPLAY_LastTimeLabel",
+    "max_bytes": 11,
+    "en": "Last"
+  },
+  {
+    "id": 135,
+    "key": "RACEDISPLAY_LiveMode",
+    "max_bytes": 8,
+    "en": "Live"
+  },
+  {
+    "id": 136,
+    "key": "RACEDISPLAY_MaxSpeed",
+    "max_bytes": 18,
+    "en": "Max Speed"
+  },
+  {
+    "id": 137,
+    "key": "RACEDISPLAY_NewRecord",
+    "max_bytes": 15,
+    "en": "New Record"
+  },
+  {
+    "id": 138,
+    "key": "RACEDISPLAY_PPTimeLabel",
+    "max_bytes": 5,
+    "en": "PP"
+  },
+  {
+    "id": 139,
+    "key": "RACEDISPLAY_PitIn",
+    "max_bytes": 24,
+    "en": "%s Pitting In..."
+  },
+  {
+    "id": 140,
+    "key": "RACEDISPLAY_PlayerWin",
+    "max_bytes": 23,
+    "en": "PLAYER %d WIN"
+  },
+  {
+    "id": 141,
+    "key": "RACEDISPLAY_PleaseConnect",
+    "max_bytes": 26,
+    "en": "Connection Error"
+  },
+  {
+    "id": 142,
+    "key": "RACEDISPLAY_PolePosition",
+    "max_bytes": 30,
+    "en": "%s in Pole Position"
+  },
+  {
+    "id": 143,
+    "key": "RACEDISPLAY_PrizeBronze",
+    "max_bytes": 7,
+    "en": "BRONZE"
+  },
+  {
+    "id": 144,
+    "key": "RACEDISPLAY_PrizeGold",
+    "max_bytes": 5,
+    "en": "GOLD"
+  },
+  {
+    "id": 145,
+    "key": "RACEDISPLAY_PrizeSilver",
+    "max_bytes": 8,
+    "en": "SILVER"
+  },
+  {
+    "id": 146,
+    "key": "RACEDISPLAY_QualifyMode",
+    "max_bytes": 15,
+    "en": "QUALIFY"
+  },
+  {
+    "id": 147,
+    "key": "RACEDISPLAY_Rank10th",
+    "max_bytes": 7,
+    "en": "10th"
+  },
+  {
+    "id": 148,
+    "key": "RACEDISPLAY_Rank11th",
+    "max_bytes": 7,
+    "en": "11th"
+  },
+  {
+    "id": 149,
+    "key": "RACEDISPLAY_Rank12th",
+    "max_bytes": 7,
+    "en": "12th"
+  },
+  {
+    "id": 150,
+    "key": "RACEDISPLAY_Rank1st",
+    "max_bytes": 4,
+    "en": "1st"
+  },
+  {
+    "id": 151,
+    "key": "RACEDISPLAY_Rank2nd",
+    "max_bytes": 6,
+    "en": "2nd"
+  },
+  {
+    "id": 152,
+    "key": "RACEDISPLAY_Rank3rd",
+    "max_bytes": 6,
+    "en": "3rd"
+  },
+  {
+    "id": 153,
+    "key": "RACEDISPLAY_Rank4th",
+    "max_bytes": 6,
+    "en": "4th"
+  },
+  {
+    "id": 154,
+    "key": "RACEDISPLAY_Rank5th",
+    "max_bytes": 6,
+    "en": "5th"
+  },
+  {
+    "id": 155,
+    "key": "RACEDISPLAY_Rank6th",
+    "max_bytes": 6,
+    "en": "6th"
+  },
+  {
+    "id": 156,
+    "key": "RACEDISPLAY_Rank7th",
+    "max_bytes": 6,
+    "en": "7th"
+  },
+  {
+    "id": 157,
+    "key": "RACEDISPLAY_Rank8th",
+    "max_bytes": 6,
+    "en": "8th"
+  },
+  {
+    "id": 158,
+    "key": "RACEDISPLAY_Rank9th",
+    "max_bytes": 6,
+    "en": "9th"
+  },
+  {
+    "id": 159,
+    "key": "RACEDISPLAY_ReadyQualify",
+    "max_bytes": 55,
+    "en": "Qualifying Starts After 1 Warm-Up Lap"
+  },
+  {
+    "id": 160,
+    "key": "RACEDISPLAY_RecordEnd",
+    "max_bytes": 38,
+    "en": "Replay Save Complete"
+  },
+  {
+    "id": 161,
+    "key": "RACEDISPLAY_RecordLapLabel",
+    "max_bytes": 18,
+    "en": "Record Lap"
+  },
+  {
+    "id": 162,
+    "key": "RACEDISPLAY_RecordSpeed",
+    "max_bytes": 18,
+    "en": "RECORD SPEED"
+  },
+  {
+    "id": 163,
+    "key": "RACEDISPLAY_RecordSpeedLabel",
+    "max_bytes": 8,
+    "en": "Record"
+  },
+  {
+    "id": 164,
+    "key": "RACEDISPLAY_RecordTime",
+    "max_bytes": 15,
+    "en": "RECORD TIME"
+  },
+  {
+    "id": 165,
+    "key": "RACEDISPLAY_RecordTimeLabel",
+    "max_bytes": 8,
+    "en": "Record"
+  },
+  {
+    "id": 166,
+    "key": "RACEDISPLAY_ReplayMode",
+    "max_bytes": 13,
+    "en": "REPLAY"
+  },
+  {
+    "id": 167,
+    "key": "RACEDISPLAY_SessionSpeedLabel",
+    "max_bytes": 9,
+    "en": "Best"
+  },
+  {
+    "id": 168,
+    "key": "RACEDISPLAY_StartQualify",
+    "max_bytes": 29,
+    "en": "Start Qualifying"
+  },
+  {
+    "id": 169,
+    "key": "RACEDISPLAY_TimeLabel",
+    "max_bytes": 7,
+    "en": "Time"
+  },
+  {
+    "id": 170,
+    "key": "RACEDISPLAY_TimeLimit",
+    "max_bytes": 18,
+    "en": "Time Limit"
+  },
+  {
+    "id": 171,
+    "key": "RACEDISPLAY_TimeTrialFail",
+    "max_bytes": 13,
+    "en": "FAIL"
+  },
+  {
+    "id": 172,
+    "key": "RACEDISPLAY_TotalTimeLabel",
+    "max_bytes": 7,
+    "en": "Total"
+  },
+  {
+    "id": 173,
+    "key": "RACEDISPLAY_TrialTimeLabel",
+    "max_bytes": 7,
+    "en": "Time"
+  },
+  {
+    "id": 174,
+    "key": "RACEDISPLAY_WaitOther",
+    "max_bytes": 41,
+    "en": "Waiting Opponent's Actions..."
+  },
+  {
+    "id": 175,
+    "key": "RACEDISPLAY_WrongWay",
+    "max_bytes": 21,
+    "en": "WRONG WAY"
+  },
+  {
+    "id": 176,
+    "key": "RACEMENUTEXT_Lap",
+    "max_bytes": 7,
+    "en": "lap"
+  },
+  {
+    "id": 177,
+    "key": "RACEMENUTEXT_Laps",
+    "max_bytes": 8,
+    "en": "laps"
+  },
+  {
+    "id": 178,
+    "key": "RACEMENUTEXT_Pt",
+    "max_bytes": 5,
+    "en": "pt"
+  },
+  {
+    "id": 179,
+    "key": "RACEMENUTEXT_Pts",
+    "max_bytes": 6,
+    "en": "pts"
+  },
+  {
+    "id": 180,
+    "key": "RACEMENUTEXT_Running",
+    "max_bytes": 19,
+    "en": "Still Running..."
+  },
+  {
+    "id": 181,
+    "key": "RACEMSG_SessionBest",
+    "max_bytes": 21,
+    "en": "SESSION BEST"
+  },
+  {
+    "id": 182,
+    "key": "SETTING_CUSTOM",
+    "max_bytes": 19,
+    "en": "CUSTOM"
+  },
+  {
+    "id": 183,
+    "key": "SETTING_UNIT_DEGREE",
+    "max_bytes": 3,
+    "en": "¡ë"
+  },
+  {
+    "id": 184,
+    "key": "SETTING_UNIT_KGF_MM",
+    "max_bytes": 7,
+    "en": "kgf/mm"
+  },
+  {
+    "id": 185,
+    "key": "SETTING_UNIT_LAPS",
+    "max_bytes": 13,
+    "en": "%d Lap(s)"
+  },
+  {
+    "id": 186,
+    "key": "SETTING_UNIT_LEVEL",
+    "max_bytes": 8,
+    "en": "Level"
+  },
+  {
+    "id": 187,
+    "key": "SETTING_UNIT_MM",
+    "max_bytes": 3,
+    "en": "mm"
+  },
+  {
+    "id": 188,
+    "key": "SHORTMENU_LAPS_PLURAL",
+    "max_bytes": 8,
+    "en": "Laps"
+  },
+  {
+    "id": 189,
+    "key": "SHORTMENU_LAPS_SINGLE",
+    "max_bytes": 7,
+    "en": "Lap"
+  },
+  {
+    "id": 190,
+    "key": "SHORTMENU_POINT_PLURAL",
+    "max_bytes": 6,
+    "en": "pts"
+  },
+  {
+    "id": 191,
+    "key": "SHORTMENU_POINT_SINGLE",
+    "max_bytes": 5,
+    "en": "pt"
+  },
+  {
+    "id": 192,
+    "key": "SHORTMENU_SESSION_AFTER",
+    "max_bytes": 8,
+    "en": "Race"
+  },
+  {
+    "id": 193,
+    "key": "SHORTMENU_SESSION_BRFORE",
+    "max_bytes": 3,
+    "en": "#"
+  }
+]

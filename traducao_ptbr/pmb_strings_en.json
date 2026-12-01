@@ -1,0 +1,1329 @@
+{
+  "arcade1.pmb": [
+    [
+      "Please complete one of the levels",
+      36
+    ],
+    [
+      "Please select settings for this car",
+      36
+    ],
+    [
+      "You must wait until all competitors are finished",
+      52
+    ],
+    [
+      "Tokyo Route 246",
+      16
+    ],
+    [
+      "Apricot Hill Raceway",
+      24
+    ],
+    [
+      "Deep Forest Raceway",
+      20
+    ],
+    [
+      "Grand Valley Speedway",
+      24
+    ],
+    [
+      "Laguna Seca Raceway",
+      20
+    ],
+    [
+      "Mid-Field Raceway",
+      20
+    ],
+    [
+      "Monte Carlo",
+      12
+    ],
+    [
+      "Tokyo Route 246 (R)",
+      20
+    ],
+    [
+      "Apricot Hill (R)",
+      20
+    ],
+    [
+      "Deep Forest (R)",
+      16
+    ],
+    [
+      "Grand Valley (R)",
+      20
+    ],
+    [
+      "Mid-Field (R)",
+      16
+    ],
+    [
+      "Rome (R)",
+      12
+    ],
+    [
+      "S. Stage R. 11 Rev.",
+      20
+    ],
+    [
+      "S. Stage R. 5 Rev.",
+      20
+    ],
+    [
+      "Seattle Rev.",
+      16
+    ],
+    [
+      "Complex String Rev.",
+      20
+    ],
+    [
+      "Smokey Mountain N. Rev.",
+      24
+    ],
+    [
+      "Swiss Alps Rev.",
+      16
+    ],
+    [
+      "Tahiti Dirt Rev.",
+      20
+    ],
+    [
+      "Tahiti Maze Rev.",
+      20
+    ],
+    [
+      "Trial Mountain Rev.",
+      20
+    ],
+    [
+      "Rome Circuit",
+      16
+    ],
+    [
+      "Special Stage Route 11",
+      24
+    ],
+    [
+      "Special Stage Route 5",
+      24
+    ],
+    [
+      "Seattle Circuit ",
+      20
+    ],
+    [
+      "Smokey Mountain  ",
+      20
+    ],
+    [
+      "Swiss Alps",
+      12
+    ],
+    [
+      "Super Speedway Circuit",
+      24
+    ],
+    [
+      "Tahiti Dirt Track",
+      20
+    ],
+    [
+      "Tahiti Maze Circuit",
+      20
+    ],
+    [
+      "Test Course",
+      12
+    ],
+    [
+      "Trial Mountain Circuit",
+      24
+    ],
+    [
+      "GOAL",
+      8
+    ],
+    [
+      "Do you wish to watch the ending movie?",
+      40
+    ],
+    [
+      "For inexperienced drivers",
+      28
+    ],
+    [
+      "For drivers with more experience",
+      36
+    ],
+    [
+      "For exceptional drivers",
+      24
+    ],
+    [
+      "For real professional drivers",
+      32
+    ],
+    [
+      "CLASS A",
+      8
+    ],
+    [
+      "CLASS B",
+      8
+    ],
+    [
+      "CLASS C",
+      8
+    ],
+    [
+      "RALLY CLASS",
+      12
+    ],
+    [
+      "CLASS S",
+      8
+    ],
+    [
+      "Please select a road car",
+      28
+    ],
+    [
+      "There is no car in the garage",
+      32
+    ],
+    [
+      "Please select a rally car",
+      28
+    ],
+    [
+      "Guest Garage",
+      16
+    ],
+    [
+      "Home Garage",
+      12
+    ],
+    [
+      "1st",
+      4
+    ],
+    [
+      "RECORDS:",
+      12
+    ],
+    [
+      "2nd",
+      4
+    ],
+    [
+      "3rd",
+      4
+    ],
+    [
+      "Time Trial No. 1",
+      20
+    ],
+    [
+      "Time Trial No. 2",
+      20
+    ],
+    [
+      "Time Trial No. 3",
+      20
+    ],
+    [
+      "Time Trial No. 4",
+      20
+    ],
+    [
+      "Time Trial No. 5",
+      20
+    ],
+    [
+      "Time Trial No. 6",
+      20
+    ],
+    [
+      "Time Trial No. 7",
+      20
+    ],
+    [
+      "Time Trial No. 8",
+      20
+    ],
+    [
+      "Time Trial No. 9",
+      20
+    ],
+    [
+      "Time Trial No. 10",
+      20
+    ],
+    [
+      "Total Length",
+      16
+    ],
+    [
+      "Waiting for other competitors",
+      32
+    ]
+  ],
+  "gt_mode1.pmb": [
+    [
+      "This is already bought",
+      24
+    ],
+    [
+      "The purchase is complete",
+      28
+    ],
+    [
+      "Do you want to buy this?",
+      28
+    ],
+    [
+      "Do you want to get into the car now?",
+      40
+    ],
+    [
+      "BACK",
+      8
+    ],
+    [
+      "Max Power",
+      12
+    ],
+    [
+      "Tread(Rear)",
+      12
+    ],
+    [
+      "Drive type",
+      12
+    ],
+    [
+      "Engine type",
+      12
+    ],
+    [
+      "Aspiration type",
+      16
+    ],
+    [
+      "Power / Weight Ratio",
+      24
+    ],
+    [
+      "Torque / Weight Ratio",
+      24
+    ],
+    [
+      "Max Torque",
+      12
+    ],
+    [
+      "Displacement",
+      16
+    ],
+    [
+      "Vehicle Weight",
+      16
+    ],
+    [
+      "Height",
+      8
+    ],
+    [
+      "Length",
+      8
+    ],
+    [
+      "Total Width",
+      12
+    ],
+    [
+      "Wheel Base",
+      12
+    ],
+    [
+      "Tread(Front)",
+      16
+    ],
+    [
+      "A Grade License needed to enter",
+      32
+    ],
+    [
+      "B Grade License needed to enter",
+      32
+    ],
+    [
+      "Rally License needed to enter",
+      32
+    ],
+    [
+      "IA Grade License needed to enter",
+      36
+    ],
+    [
+      "IB Grade License needed to enter",
+      36
+    ],
+    [
+      "S Grade License needed to enter",
+      32
+    ],
+    [
+      "Your garage is full",
+      20
+    ],
+    [
+      "You do not have a car",
+      24
+    ],
+    [
+      "You do not have enough money",
+      32
+    ],
+    [
+      "You cannot buy this car. You must win it",
+      44
+    ],
+    [
+      "You cannot change the wheels on this model",
+      44
+    ],
+    [
+      "You are not permitted to sell this car",
+      40
+    ],
+    [
+      "NA Cars only",
+      16
+    ],
+    [
+      "Turbo only",
+      12
+    ],
+    [
+      "No cars are excluded",
+      24
+    ],
+    [
+      "Rules Apply",
+      12
+    ],
+    [
+      "For 4WD Cars only",
+      20
+    ],
+    [
+      "For FF cars only",
+      20
+    ],
+    [
+      "For FR cars only",
+      20
+    ],
+    [
+      "For MR cars only",
+      20
+    ],
+    [
+      "For RR cars only",
+      20
+    ],
+    [
+      "You will need level 1",
+      24
+    ],
+    [
+      "You will need level 2",
+      24
+    ],
+    [
+      "You will need level 3",
+      24
+    ],
+    [
+      "You will need level 4",
+      24
+    ],
+    [
+      "You will need level 5",
+      24
+    ],
+    [
+      "You will need level 6",
+      24
+    ],
+    [
+      "You will need level 7",
+      24
+    ],
+    [
+      "You will need level 8",
+      24
+    ],
+    [
+      "Rally Cars only",
+      16
+    ],
+    [
+      "For non tuned cars only",
+      24
+    ],
+    [
+      "For Racing Cars only",
+      24
+    ],
+    [
+      "For Tuned Cars only",
+      20
+    ],
+    [
+      "You do not currently have a car selected",
+      44
+    ],
+    [
+      "You cannot play in this mode",
+      32
+    ],
+    [
+      "d day",
+      7
+    ],
+    [
+      "Day.",
+      8
+    ],
+    [
+      "Do you wish to purchase this wheel set?",
+      40
+    ],
+    [
+      "Do you want to fit this now?",
+      32
+    ],
+    [
+      "BY ASP.",
+      8
+    ],
+    [
+      "BY COLOUR",
+      12
+    ],
+    [
+      "BY DATE",
+      8
+    ],
+    [
+      "BY DISTANCE",
+      12
+    ],
+    [
+      "BY DRIVE",
+      12
+    ],
+    [
+      "BY MAKER",
+      12
+    ],
+    [
+      "BY NAME",
+      8
+    ],
+    [
+      "BY POWER",
+      12
+    ],
+    [
+      "BY PRICE",
+      12
+    ],
+    [
+      "SORT...",
+      8
+    ],
+    [
+      "You will need Rally tyres",
+      28
+    ],
+    [
+      "WORK COMPLETED SUCCESSFULLY",
+      28
+    ]
+  ],
+  "setting1.pmb": [
+    [
+      "N/A",
+      4
+    ],
+    [
+      "Equipped",
+      12
+    ],
+    [
+      "Brake Balance Controller",
+      28
+    ],
+    [
+      "Normal",
+      8
+    ],
+    [
+      "Racing",
+      8
+    ],
+    [
+      "Brake Kit",
+      12
+    ],
+    [
+      "Sports",
+      8
+    ],
+    [
+      "Twin Plate",
+      12
+    ],
+    [
+      "Triple Plate",
+      16
+    ],
+    [
+      "Clutch",
+      8
+    ],
+    [
+      "Semi Racing",
+      12
+    ],
+    [
+      "Flywheel",
+      12
+    ],
+    [
+      "1way",
+      8
+    ],
+    [
+      "1.5way",
+      8
+    ],
+    [
+      "2way",
+      8
+    ],
+    [
+      "Full Customisation",
+      20
+    ],
+    [
+      "LSD",
+      4
+    ],
+    [
+      "Close Gearing",
+      16
+    ],
+    [
+      "Super Close Gearing",
+      20
+    ],
+    [
+      "Transmission",
+      16
+    ],
+    [
+      "Driveshaft/Carbon",
+      20
+    ],
+    [
+      "Driveshaft",
+      12
+    ],
+    [
+      "ROM",
+      4
+    ],
+    [
+      "Air Filter",
+      14
+    ],
+    [
+      "Stage1",
+      8
+    ],
+    [
+      "Stage2",
+      8
+    ],
+    [
+      "Stage3",
+      8
+    ],
+    [
+      "NA Tuning",
+      12
+    ],
+    [
+      "Controller",
+      12
+    ],
+    [
+      "Active Stability Manager",
+      28
+    ],
+    [
+      "AYC Controller",
+      16
+    ],
+    [
+      "TCS Controller",
+      16
+    ],
+    [
+      "Simulation",
+      12
+    ],
+    [
+      "VCD Controller",
+      16
+    ],
+    [
+      "Suspension Kit",
+      16
+    ],
+    [
+      "Normal Tyres",
+      16
+    ],
+    [
+      "Racing Super Soft",
+      20
+    ],
+    [
+      "Simulation Tyres",
+      20
+    ],
+    [
+      "Sports Tyre",
+      12
+    ],
+    [
+      "Racing Super Hard",
+      20
+    ],
+    [
+      "Racing Hard",
+      12
+    ],
+    [
+      "Racing Medium Hard",
+      20
+    ],
+    [
+      "Racing Medium",
+      16
+    ],
+    [
+      "Racing Medium Soft",
+      20
+    ],
+    [
+      "Racing Soft",
+      12
+    ],
+    [
+      "Front Tyres",
+      12
+    ],
+    [
+      "Rear Tyres",
+      12
+    ],
+    [
+      "Racing Big",
+      12
+    ],
+    [
+      "Intercooler",
+      12
+    ],
+    [
+      "Stage4",
+      8
+    ],
+    [
+      "Turbo Kit",
+      12
+    ],
+    [
+      "You cannot change the tyres",
+      28
+    ],
+    [
+      "This contravenes the rules of the current race.",
+      48
+    ],
+    [
+      "Some settings were not restored",
+      32
+    ],
+    [
+      "You cannot install those parts",
+      32
+    ],
+    [
+      "Spring Rate",
+      12
+    ],
+    [
+      "Ride Height Adjustment",
+      24
+    ],
+    [
+      "Damper",
+      8
+    ],
+    [
+      "Damper Bound",
+      16
+    ],
+    [
+      "Damper Rebound",
+      16
+    ],
+    [
+      "Camber Angle",
+      16
+    ],
+    [
+      "Toe Angle",
+      12
+    ],
+    [
+      "Stabiliser",
+      12
+    ],
+    [
+      "Brake Balance",
+      16
+    ],
+    [
+      "LSD Initial",
+      12
+    ],
+    [
+      "LSD Acceleration",
+      20
+    ],
+    [
+      "LSD Decrease",
+      16
+    ],
+    [
+      "Gear Ratio",
+      12
+    ],
+    [
+      "Down Force",
+      12
+    ],
+    [
+      "Change parts",
+      16
+    ],
+    [
+      "Settings",
+      12
+    ],
+    [
+      "Load Setting",
+      16
+    ],
+    [
+      "Save Settings",
+      16
+    ],
+    [
+      "EXIT",
+      8
+    ],
+    [
+      "Machine Setting",
+      16
+    ],
+    [
+      "Front",
+      8
+    ],
+    [
+      "Rear",
+      8
+    ],
+    [
+      "The front / rear braking balance can be adjusted using the anti-lock braking system. ",
+      88
+    ],
+    [
+      "Adjustment of the LSD acceleration effect . . . If the effect is strengthened in acceleration, the force propelling the car forward when exiting a corner (traction) will become stronger. When accelerating while turning at the exit of a corner, in cases where the inside tyre suffers wheelspin and white smoke is given off, wheelspin can be reduced by strengthening the LSD acceleration.  ",
+      392
+    ],
+    [
+      "Adjustment of the LSD deceleration effect . . . If the effect is strengthened in deceleration, the behaviour of the car will be stabilised when entering corners, ie. the car will become difficult to turn. This is effective when driving in such a way that braking is delayed until the last minute, and the corner is entered while maintaining braking. In cases of cars which are originally difficult to turn, this tendency is reinforced.",
+      436
+    ],
+    [
+      "Adjustment of the LSD initial torque . . . by increasing the initial torque, the response of the LSD effect becomes quicker. The stability of the car when driving normally can also be increased, ie. the car will become difficult to turn. It is not advisable to increase the initial torque of cars that are difficult to turn. This is not limited only to drivers who are good at drift control and can turn the car through use of acceleration.",
+      444
+    ],
+    [
+      "Downforce adjustment. . . The front and rear downforce (the force from air pressure pressing down on the ground) can be adjusted. The downforce has a strong effect when speed is high, but doesn't particularly work at low speeds. The character of the car can be changed during high-speed cornering by altering the front / rear downforce balance. If the front is strengthened, there is a tendency to oversteer (a condition where the front sticks and the rear flows easily), and if the rear is strengthened, there is the opposite tendency to understeer (a condition where the rear sticks and the front flows easily) . Through a combination of front / rear tyre choice and suspension settings which are also effective at low speeds, and downforce setting which is effective at high speeds, the character of the car at low speeds and the character of the car at high speeds can be controlled.",
+      888
+    ],
+    [
+      "The strength of the active stability management system can be adjusted. Strengthening it will make spin more difficult, and make it harder to turn. Controlled use of the brakes also means that acceleration will be sacrificed. Effective use of the active stability management system will mean that the car drives easily without losing speed.",
+      344
+    ],
+    [
+      "Stability Management System",
+      28
+    ],
+    [
+      "The strength of the active yaw control system that turns the car can be adjusted by changing the torque distribution to the left and right drive wheels. If it's strengthened up to a certain level, the car will be easier to turn. Although the effect can be felt on a racing circuit, the main benefit is that on courses such as dirt roads where the steering response deteriorates, turning is possible with low resistance and a small steering angle. ",
+      448
+    ],
+    [
+      "The variable center differential allows the front / rear torque distribution to be adjusted.  Adjustment can be made within a range from front 50% / rear 50%, to front 10% / rear 90%. For example, in the case of distributing 50% each, traction can be obtained (grip will make the car go forward) like an off-road 4-wheel drive, but the car will become extremely difficult to turn. However, if distribution is set at 10% front / 90% rear, the movement of the car will become very close to that of a rear-wheel drive, and in some cases power oversteer may occur due to acceleration. It is best to adjust to the optimum torque distribution to match the driver's preferences, and the stage being driven. ",
+      704
+    ],
+    [
+      "Variable Center Differential Controler",
+      40
+    ],
+    [
+      "The front and rear camber angles can be adjusted. By applying camber angle, the tyres can be used effectively during cornering. If too much camber angle is applied, it will be difficult for the brakes to work. An angle of between 3 and 4 degrees will be effective with no harmful side-effects. By adjusting the camber angle of the front and rear tyres, the front / rear grip balance can be changed during cornering.",
+      416
+    ],
+    [
+      "Damper adjustment . . . Dampers are parts that suppress the continuation of vertical vibration of the car (which is supported by springs), when it is being driven. If cars had no dampers and only springs, the car would continuously bounce up and down as it was driven. The dampers work to stop this by resisting the force of the car which would vibrate due to the impact force of the springs.Therefore, when hard springs with a strong impact force - ie. springs with a high spring rate - are fitted, the dampers used to suppress that vibration must also be much harder. If soft springs are set and hard dampers are fitted, the dampers will hinder the flexible movement of the springs, the movement of the suspension will stiffen, and the tyres will not grip the road surface cleanly. Gauge whether or not the spring rate and the strength of the dampers match. When the car rides up on a surface such as the kerb and the vertical movement doesn't settle quickly, the dampers may be too weak. If there is clunking and the car rises hard or jumps stiffly on surfaces such as a kerb, this is evidence that the dampers are too strong.   ",
+      1136
+    ],
+    [
+      "Adjust the strength of the damper bound. When the suspension compresses, if it is set too strong, the suspension will stiffen, and the car may jump.  ",
+      152
+    ],
+    [
+      "Adjust the strength of the damper rebound. This can be set stronger than the bound. The aim is for about twice or 4 times the strength of the bound.",
+      152
+    ],
+    [
+      "The front / rear height of the car can be adjusted independently. Although lowering the height of the car as much as possible will improve driving performance, if the car is lowered too much the suspension stroke will be insufficient resulting in a tendency for the car to jump. If the car height is lowered, use the smaller suspension stroke effectively, for example, by replacing the springs with hard ones.  By changing the balance of front / rear car height, the front / rear weight distribution of the car can be finely adjusted. ",
+      536
+    ],
+    [
+      "The spring rate can be adjusted. The objective of running hard springs in such situations as races is where the driver wishes to reduce the longitudinal and lateral movement of a moving car as much as possible, and where there is a desire to lower the centre of gravity of a car which has had the height lowered as far as possible. Through these means, the 4 tyres can be used equally, and cornering performance is improved. However, there is a danger of lowering the car height too far and the suspension being too low. There is a standard range of suspension operating amount (amount of stroke) for each car, and exceeding this range will cause rubbing of the tyres against the wheel housings in the car body, and bottoming out of the body on the road. To prevent these phenomena, deal with the energy from when the car is driven within the narrow suspension stroke range, reduced by lowering of the car height, and springs with a high spring rate, ie. hard springs. Take care when raising the spring rate, even if the car height is lowered only marginally, but sufficient suspension stroke is assured, the car will have a low centre of gravity, and will be easy to drive, and be capable of producing fast times. Avoid increasing the spring rate any more than necessary.   ",
+      1276
+    ],
+    [
+      "The strength of the stabiliser (anti-roll bar) can be adjusted. The stabiliser works to suppress the left / right tilting (rolling) of the car. Think of it as springs acting against the left / right stroke difference of the suspension. For example, in braking on a level road, where the left / right suspension has completely the same stroke, the stabilizer has no effect. Wheras in cornering etc., when one side of the suspension compresses and the other side extends, it limits that movement. The stabilizer is also known as an anti-roll bar, a part that controls the roll of the car, and has only an auxiliary job. The main job of suppressing the rolling of the car is taken by the springs, and the stabiliser only plays a supporting role. If the stabiliser is applied too strongly, the car will tend to be difficult to drive; for example, by the tyre simply riding up on the inside kerb, the car will jump up. It is best to consider the stabilizer only as an enhancement. ",
+      980
+    ],
+    [
+      "The toe angle of the front and rear tyres can be adjusted. If the front is slightly toed-out, the steering response will deteriorate marginally, but the loss of grip in turns will be reduced. If the rear tyre is toed-in, the stability of the car on a straight road will increase. Although it will be easy to change the direction of the car if the rear is set toed-out, in most cases, low-level oversteer will occur and the car will become difficult to drive. The rear toe angle has a marginally greater influence on the characteristics of the car compared to the front.",
+      572
+    ]
+  ],
+  "memorycard1.pmb": [
+    [
+      "The data is damaged",
+      20
+    ],
+    [
+      "Invalid version of data",
+      24
+    ],
+    [
+      "COMPLETE",
+      12
+    ],
+    [
+      "READING GAME DATA",
+      20
+    ],
+    [
+      "Do not remove Memory Card (PS2)",
+      32
+    ],
+    [
+      "Load Failed",
+      12
+    ],
+    [
+      "Autoloading data from Memory Card (PS2).",
+      44
+    ],
+    [
+      "Demonstration",
+      16
+    ],
+    [
+      "CANCEL",
+      8
+    ],
+    [
+      "OK?",
+      4
+    ],
+    [
+      "Memory Card (PS2) is unformatted. Format and save?",
+      52
+    ],
+    [
+      "Do you wish to overwrite this?",
+      32
+    ],
+    [
+      "SAVE OK?",
+      12
+    ],
+    [
+      "COPY OK?",
+      12
+    ],
+    [
+      "DELETE OK?",
+      12
+    ],
+    [
+      "Format Memory Card (PS2) in MEMORY CARD slot 1 and copy",
+      56
+    ],
+    [
+      "Format Memory Card (PS2) in MEMORY CARD slot 2 and copy",
+      56
+    ],
+    [
+      "LOAD OK?",
+      12
+    ],
+    [
+      "Save changed comment?",
+      24
+    ],
+    [
+      "The same file already exists",
+      32
+    ],
+    [
+      "dKB or more free space needed",
+      31
+    ],
+    [
+      "CHANGE COMM",
+      12
+    ],
+    [
+      "COPY",
+      8
+    ],
+    [
+      "DELETE",
+      8
+    ],
+    [
+      "LOAD",
+      8
+    ],
+    [
+      "OVERWRITE",
+      12
+    ],
+    [
+      "Save as new",
+      12
+    ],
+    [
+      "FILE OPERATION",
+      16
+    ],
+    [
+      "LOAD BEST",
+      12
+    ],
+    [
+      "LOAD REPLAY ",
+      16
+    ],
+    [
+      "LOAD SETTINGS",
+      16
+    ],
+    [
+      "LOAD TRACK",
+      12
+    ],
+    [
+      "SAVE BEST",
+      12
+    ],
+    [
+      "SAVE REPLAY ",
+      16
+    ],
+    [
+      "SAVE SETTING",
+      16
+    ],
+    [
+      "SAVE TRACK",
+      12
+    ],
+    [
+      "Complete",
+      12
+    ],
+    [
+      "Now Saving...",
+      16
+    ],
+    [
+      "Now Copying...",
+      16
+    ],
+    [
+      "Now Deleting...",
+      16
+    ],
+    [
+      "Now Loading...",
+      16
+    ],
+    [
+      "Insufficient free space",
+      24
+    ],
+    [
+      "Save Failed",
+      12
+    ],
+    [
+      "LOAD GAME",
+      12
+    ],
+    [
+      "LOAD GAME OK?",
+      16
+    ],
+    [
+      "There is no GT3 game data present",
+      36
+    ],
+    [
+      "No Memory Card (PS2).",
+      24
+    ],
+    [
+      "Select MEMORY CARD Slot",
+      24
+    ],
+    [
+      "NOW Loading...",
+      16
+    ],
+    [
+      "This file is write protected",
+      32
+    ],
+    [
+      "LOAD GARAGE DATA OK?",
+      24
+    ],
+    [
+      "SAVE GAME OK?",
+      16
+    ],
+    [
+      "Format Memory Card (PS2) and save",
+      36
+    ],
+    [
+      "OVERWRITE OK?",
+      16
+    ],
+    [
+      "A GT3 Game file already exists on this Memory Card (PS2).",
+      60
+    ],
+    [
+      "GT3 Game file is damaged",
+      28
+    ],
+    [
+      "NOW Saving...",
+      16
+    ],
+    [
+      "Push START button to move to FILE OPERATION menu",
+      52
+    ],
+    [
+      "SAVE GAME DATA",
+      16
+    ],
+    [
+      "Decide",
+      8
+    ],
+    [
+      "Back Space",
+      12
+    ],
+    [
+      "Move Cursor",
+      12
+    ],
+    [
+      "COMMENT",
+      8
+    ]
+  ],
+  "records1.pmb": [
+    [
+      "This is objective record",
+      28
+    ],
+    [
+      "You can't delete it",
+      20
+    ],
+    [
+      "0000-00-0000",
+      16
+    ],
+    [
+      "RECORDS",
+      8
+    ],
+    [
+      "CANCEL",
+      8
+    ],
+    [
+      "DELETE",
+      8
+    ],
+    [
+      "ENTRY CODE",
+      12
+    ]
+  ],
+  "car_get1.pmb": [
+    [
+      "You have been awarded a new car! Check your Garage!",
+      52
+    ],
+    [
+      "100% Achieved",
+      16
+    ],
+    [
+      "50% Achieved",
+      16
+    ],
+    [
+      "75% Achieved",
+      16
+    ],
+    [
+      "Completed Time Trial Mode",
+      28
+    ],
+    [
+      "Completed Arcade Easy Mode",
+      28
+    ],
+    [
+      "Completed Arcade Hard Mode",
+      28
+    ],
+    [
+      "Completed Arcade Normal Mode",
+      32
+    ],
+    [
+      "Completed Arcade Pro Mode",
+      28
+    ],
+    [
+      "Won complete Championship Mode",
+      32
+    ],
+    [
+      "Endurance Race Win",
+      20
+    ],
+    [
+      "You have completed the Amateur League",
+      40
+    ],
+    [
+      "You have completed the Beginner Mode",
+      40
+    ],
+    [
+      "You have completed all GT Mode races",
+      40
+    ],
+    [
+      "You have completed all Rally Events",
+      36
+    ],
+    [
+      "You have completed all Endurance Events.",
+      44
+    ],
+    [
+      "You have completed the Professional League",
+      44
+    ],
+    [
+      "A Licences: All Gold Grade",
+      28
+    ],
+    [
+      "B Licences: All Gold Grade",
+      28
+    ],
+    [
+      "AI Licenses: All Gold Grade",
+      28
+    ],
+    [
+      "IB Licenses: All Gold Grade",
+      28
+    ],
+    [
+      "Rally Licenses: All Gold Grade",
+      32
+    ],
+    [
+      "S Licenses: All Gold Grade",
+      28
+    ],
+    [
+      "Completed Solo Event",
+      24
+    ]
+  ],
+  "trophy_get1.pmb": [],
+  "lc_get1.pmb": [],
+  "consolation_prize1.pmb": []
+}
